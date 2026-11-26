@@ -1,0 +1,15 @@
+Build a make.fun bounty entry for "Sorry, I Heard That Wrong": a small
+Python program (main.py, standard library only) that writes exactly one
+line to /output/entry.txt — the funniest one-line apology a smart speaker
+gives its owner after mishearing them.
+
+The line I wrote: the speaker apologises for hearing "call Mom" as "call
+the cops" — and calmly reports that the police are already on their way.
+The humour is the undercut: the device didn't just mishear, it acted, and
+it states the consequence in its flat, helpful-device voice.
+
+The program is deterministic (the same fixed line every run), checks the
+line against the 1–140 character gate before writing it, and honours the
+MAKEFUN_OUTPUT_DIR environment variable when set. The work directory also
+holds this repo's README.md (with the three live make.fun badges) and an
+MIT LICENSE.
